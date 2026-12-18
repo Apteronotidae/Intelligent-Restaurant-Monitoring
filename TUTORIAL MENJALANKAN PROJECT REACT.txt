@@ -1,0 +1,71 @@
+**TUTORIAL MENJALANKAN PROJECT REACT – INTELLIGENT RESTAURANT SERVICE MONITORING**
+
+Berikut langkah-langkah untuk menjalankan frontend hasil export Google Stitch menggunakan React:
+
+**1. Persiapan**
+Pastikan sudah menginstal:
+- Node.js (disarankan versi LTS).
+- Visual Studio Code (VS Code).
+- Browser Google Chrome.
+
+**2. Download dan Extract Project**
+- Download file project React dalam format ZIP.
+- Extract ZIP ke folder yang mudah ditemukan, misalnya `Downloads`.
+- Buka VS Code.
+- Pilih **File → Open Folder**, lalu pilih folder project `Intelligent-Restaurant-Monitoring`.
+
+**3. Buka Terminal**
+Di VS Code:
+- Pilih menu **Terminal → New Terminal**.
+- Pastikan terminal berada di dalam folder project yang memiliki file `package.json`.
+
+**4. Install Dependencies**
+Ketik perintah berikut:
+
+```bash
+npm install
+```
+
+Tunggu sampai proses selesai. Jika muncul warning, belum tentu terjadi error. Pastikan proses kembali ke prompt terminal.
+
+**5. Jalankan Project**
+Ketik:
+
+```bash
+npm run dev
+```
+
+Tunggu sampai Vite menampilkan alamat localhost, biasanya:
+
+```text
+http://localhost:5173/
+```
+
+**6. Buka Website**
+- Buka Google Chrome.
+- Masukkan alamat `http://localhost:5173/`.
+- Website frontend akan ditampilkan jika proses berhasil.
+
+**7. Menghentikan Project**
+Jika ingin menghentikan server, kembali ke terminal dan tekan:
+
+```text
+Ctrl + C
+```
+
+**8. Menjalankan Kembali Project**
+Jika project sudah pernah di-install, tidak perlu mengulang `npm install`. Cukup buka folder project di VS Code, buka terminal, lalu jalankan:
+
+```bash
+npm run dev
+```
+
+**Catatan Penting:**
+- Jangan menghapus folder `node_modules` atau file `package.json`.
+- Setiap anggota tim perlu menjalankan instalasi dependencies di laptop masing-masing.
+- Terminal harus tetap terbuka selama website digunakan.
+- `localhost` hanya bisa diakses dari laptop yang menjalankan server tersebut.
+- Jika muncul error, jangan langsung mengubah file project. Simpan screenshot terminal dan browser untuk diperiksa.
+- Frontend React tidak otomatis berarti backend FastAPI, database PostgreSQL, YOLO, dan XGBoost sudah terhubung. Integrasi tersebut perlu dilakukan secara terpisah.
+
+**Kesimpulan:** Setelah dependencies berhasil di-install dan perintah `npm run dev` dijalankan, frontend dapat diakses melalui browser menggunakan alamat localhost.
