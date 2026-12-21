@@ -3,3 +3,8 @@ dist
 .env
 .DS_Store
 PKM AI.mp4
+
+*.mp4
+.env
+__pycache__/
+*.py[cod]
